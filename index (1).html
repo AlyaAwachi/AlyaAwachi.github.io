@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alya Zuhair Awachi | Data Scientist | Cyber Security Graduate</title>
+<meta name="description" content="Portfolio of Alya Zuhair Awachi, Data Scientist and Cyber Security Graduate: data and NLP tools with a cyber security mindset.">
+<meta property="og:title" content="Alya Zuhair Awachi | Data Scientist | Cyber Security Graduate">
+<meta property="og:description" content="Data and NLP tools with a cyber security mindset, for risk and investigation.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#14213d;--paper:#f3f5f2;--card:#fff;--teal:#0b6e69;--flag:#a04e00;--muted:#4a5568;--line:#cdd5d0}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--ink:#e8edf5;--paper:#101a30;--card:#18243e;--teal:#6fd0c8;--flag:#ffb35c;--muted:#b4bfd1;--line:#34425f}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.0625rem/1.65 "IBM Plex Sans",system-ui,sans-serif;overflow-wrap:break-word}
+h1,h2,h3,h4{font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.15;margin:0 0 .6em}
+h1{font-size:clamp(2.4rem,7vw,4.5rem);letter-spacing:-.02em;margin-bottom:.25em}
+h2{font-size:clamp(1.7rem,4vw,2.3rem)}
+h3{font-size:1.35rem}
+h4{font-size:1.1rem;margin-top:1.8em}
+a{color:var(--teal);text-underline-offset:3px}
+a:hover{text-decoration-thickness:3px}
+:focus-visible{outline:3px solid var(--flag);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:8px;top:8px;background:var(--card);padding:8px 12px;z-index:2}
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;padding-top:14px;padding-bottom:14px}
+.name{font-weight:600}
+nav a{display:inline-block;margin-right:18px;color:var(--ink)}
+nav a:last-child{margin:0}
+.hero{display:grid;gap:32px;padding-top:56px;padding-bottom:56px;align-items:center}
+@media (min-width:900px){.hero{grid-template-columns:1.1fr .9fr}}
+.role{font-size:1.25rem;font-weight:600;color:var(--teal);margin:0 0 1em}
+.welcome{max-width:34em;margin:0 0 1.8em}
+.btn{display:inline-block;background:var(--ink);color:var(--paper);padding:12px 22px;border-radius:4px;text-decoration:none;font-weight:600}
+.btn:hover{background:var(--teal)}
+figure{margin:0}
+canvas{display:block;width:100%;aspect-ratio:4/3;background:var(--card);border:1px solid var(--line);border-radius:4px}
+figcaption{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:8px;font-size:1rem;color:var(--muted)}
+button{font:inherit;color:var(--teal);background:none;border:0;padding:0;text-decoration:underline;cursor:pointer}
+section{padding:48px 0;border-top:1px solid var(--line)}
+.row{display:grid;gap:8px 40px}
+@media (min-width:800px){.row{grid-template-columns:300px minmax(0,1fr)}}
+.row p{max-width:40em;margin-top:0}
+.skills{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.skills li{border:1px solid var(--ink);border-radius:4px;padding:6px 14px}
+.project{padding:36px 0;border-top:2px solid var(--ink)}
+.links{padding:0;list-style:none;margin:0 0 1em}
+summary{cursor:pointer;font-weight:600;color:var(--teal);padding:6px 0}
+details>div{max-width:44em;padding-top:8px}
+li{margin-bottom:.35em}
+.finding{border-left:4px solid var(--flag);padding-left:16px;font-weight:600}
+.video{aspect-ratio:16/9;width:100%;border:0;display:block;background:var(--card)}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap">
+<span class="name">Alya Zuhair Awachi</span>
+<nav aria-label="Main"><a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Projects</a></nav>
+</div></header>
+<main id="main" class="wrap">
+
+<div class="hero">
+<div>
+<h1>Alya Zuhair Awachi</h1>
+<p class="role">Data Scientist | Cyber Security Graduate</p>
+<p class="welcome">Welcome—I build data and NLP tools with a cyber security mindset, turning messy records into clear patterns for risk and investigation. Take a look through the work below.</p>
+<a class="btn" href="#work">View my work</a>
+</div>
+<figure>
+<canvas id="records" width="640" height="480" role="img" aria-label="Illustration of scattered records sorting into four groups, one of them flagged"></canvas>
+<figcaption><span>Messy records into clear patterns</span><button type="button" id="replay">Scramble and sort again</button></figcaption>
+</figure>
+</div>
+
+<section id="about" class="row" aria-labelledby="h-about">
+<h2 id="h-about">About me</h2>
+<div>
+<p>I’m a Data Science Bootcamp fellow with a Cyber Security degree and a solid grounding in networks, digital forensics and data security. I took this bootcamp to expand my knowledge and broaden my perspective.</p>
+<p>I have applied Python, NLP, sentiment analysis and network analysis to a dataset of 500,000+ emails. I have also co-built an exploratory analysis of CO2 emissions and economic growth, developed a Streamlit web app for a café’s daily operations, and entered a Kaggle competition to predict rental prices in Bahrain.</p>
+<p>I aim to bring my knowledge of data analysis, NLP and data governance to security, risk and organisational analytics, turning complex data into clear, actionable insights.</p>
+</div>
+</section>
+
+<section id="skills" class="row" aria-labelledby="h-skills">
+<h2 id="h-skills">Skills and tools</h2>
+<ul class="skills"><li>Python</li><li>NLP</li><li>SQL</li><li>Digital forensics</li></ul>
+</section>
+
+<section id="work" aria-labelledby="h-work">
+<h2 id="h-work">Projects</h2>
+
+<article class="project row">
+<h3>Coffee Shop Tracker</h3>
+<div>
+<p>A Streamlit web application to manage and monitor a café’s daily operations.</p>
+<ul class="links">
+<li><a href="https://github.com/AlyaAwachi/coffee-shop-tracker---Alya.git">Code on GitHub</a></li>
+<li><a href="https://coffee-shop-tracker---alya-5sp7ekb3cytermfv4gppen.streamlit.app/">Deployment app</a></li>
+<li><a href="https://youtu.be/_zR-KEU_mo0">Video demonstration</a></li>
+</ul>
+<details>
+<summary>Read more about Coffee Shop Tracker</summary>
+<div>
+<p><strong>Project-1--Applications: Coffee Shop Tracker</strong></p>
+<p>In this project, I developed a web application using Streamlit to manage and monitor a café’s daily operations. The application was designed to fulfil four key requirements, including managing the drinks and pastry menu, recording point-of-sale transactions, and monitoring daily sales and revenue. Additionally, I incorporated extra features to enhance the application’s functionality.</p>
+<ul>
+<li>Deployment App link: <a href="https://coffee-shop-tracker---alya-5sp7ekb3cytermfv4gppen.streamlit.app/">https://coffee-shop-tracker---alya-5sp7ekb3cytermfv4gppen.streamlit.app/</a></li>
+<li>Video Demonstration link: <a href="https://youtu.be/_zR-KEU_mo0">https://youtu.be/_zR-KEU_mo0</a></li>
+</ul>
+<iframe class="video" src="https://www.youtube-nocookie.com/embed/_zR-KEU_mo0" title="Coffee Shop Tracker video demonstration" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<p><a href="https://youtu.be/_zR-KEU_mo0">Watch the demonstration on YouTube</a></p>
+<h4>Problem statement</h4>
+<p>A local cafe has hired you to build a dual-purpose web system that manages their drink menu and tracks daily point-of-sale transactions and revenue.</p>
+<h4>Features</h4>
+<ul>
+<li><strong>About Us:</strong> The cafe’s story, house rules and owner introduction, with an image.</li>
+<li><strong>Manage Menu:</strong> A form to add drinks (Name, Size, Price, Category), an editable menu table, CSV download and CSV upload.</li>
+<li><strong>Point of Sale:</strong> Pick a drink and quantity, add it to the order, remove items before finalizing, then finalize the transaction.</li>
+<li><strong>Daily Dashboard:</strong> For a chosen date: items sold, total revenue, a bar chart of the most popular items, and a Peak Hours section.</li>
+<li><strong>Sales Log:</strong> A table of every historical transaction, with filters by item and by date.</li>
+</ul>
+<h4>The advanced requirements</h4>
+<ul>
+<li>Generate a bar chart showing the most popular items sold</li>
+<li>Implement a “Remove from Order” function in the Point of Sale view before a transaction is finalized.</li>
+</ul>
+<h4>Student’s choice innovation</h4>
+<ul>
+<li>Another bar chart in the Daily board section showcasing peak hours: A message of the busiest hour, a list of the busiest hours, and the bar chart of items sold per hour of the day.</li>
+<li>About Us page: A fake backstory was added to show the history of the cafe</li>
+</ul>
+<h4>Data storage (CSV)</h4>
+<p>The web app uses <code>st.session_state</code> to hold the menu, sales and current order while the app is running, and saves to CSV files.</p>
+<ul>
+<li><code>menu.csv</code>: Name, Size, Price, Category — When a drink is added, edited or deleted</li>
+<li><code>point_of_sales.csv</code>: Date, Time, Item, Size, Quantity, Unit Price, Total — When a transaction is finalized</li>
+<li><code>sales_log.csv</code>: The currently filtered Sales Log view — When “Save this view to CSV” is clicked</li>
+</ul>
+<p>Upload / Edit / Download loop: download the menu with Download menu.csv, edit it in Excel or Numbers, then load it back with Upload a menu CSV and Load uploaded menu.</p>
+<p><strong>Tools:</strong> Python, Streamlit, CSV</p>
+</div>
+</details>
+</div>
+</article>
+
+<article class="project row">
+<h3>Component-Based System</h3>
+<ul class="links"><li><a href="https://github.com/AlyaAwachi/Component-Based-System.git">Code on GitHub</a></li></ul>
+</article>
+
+<article class="project row">
+<h3>CO2 Emissions Analysis</h3>
+<div>
+<p><strong>Can We Grow Without Polluting? CO2 Emissions &amp; Economic Growth, 2000–2022</strong><br>By: Noor Mohamed &amp; Alya Awachi</p>
+<p class="finding">Only 39 of 163 countries (24%) grew their economy while cutting CO2.</p>
+<ul class="links">
+<li><a href="https://github.com/NoorHenigal/CO2-Emissions-Noor-Alya.git">Code on GitHub</a></li>
+<li><a href="https://github.com/owid/co2-data">Our World in Data CO2 dataset</a></li>
+</ul>
+<details>
+<summary>Read more about CO2 Emissions Analysis</summary>
+<div>
+<h4>Problem statement</h4>
+<p>As countries’ economies grow, their CO2 emissions usually grow too. Some countries, however, managed to grow their economy while cutting CO2, which is referred to as decoupling. This project finds which countries decoupled between 2000 and 2022 and what they have in common.</p>
+<h4>Executive summary</h4>
+<p>We explored a CO2 emissions dataset of 43,746 rows and 80 columns (1850–2023). We cleaned it by keeping only country rows, keeping only 2000–2022 (older years are mostly empty and GDP stops at 2022), and keeping the 11 columns our question needs. Blank coal, gas and cement values were imputed with 0 after proving with code that they mean the country did not use that fuel. 35 countries with no GDP were dropped, leaving 163 countries with no missing values.</p>
+<p>We compared each country in 2000 and 2022. Only 39 of 163 countries (24%) grew their GDP while cutting CO2. Overall, GDP grew about 118% while CO2 grew about 47%, and GDP growth and CO2 growth have a moderate link (Spearman 0.67). Decoupled countries cut their coal share by a median of 7.2 points (others: no change), and in 2000 they were already about 5 times richer and 7 times bigger polluters per person.</p>
+<p>Decoupling is possible but still rare. It is linked to moving away from coal, and it mostly happened in rich, high-emitting countries.</p>
+<h4>Conclusions</h4>
+<ul>
+<li>Only 39 of 163 countries (24%) grew their economy while cutting CO2.</li>
+<li>CO2 is rising more slowly than GDP (+47% vs +118%), but it is still rising.</li>
+<li>Countries that grew more tended to pollute more (Spearman 0.67).</li>
+<li>Decoupled countries cut their coal share by a median of 7.2 points; others did not change.</li>
+<li>Decoupled countries were already about 5 times richer and 7 times bigger polluters per person in 2000.</li>
+</ul>
+<h4>Recommendations</h4>
+<ul>
+<li>Reduce reliance on coal: decoupling is linked to moving away from coal.</li>
+<li>Rich, high-emitting countries should lead: they have the most room and resources to cut.</li>
+<li>Support poorer countries: they are still growing their economy and CO2 together.</li>
+</ul>
+<h4>Limitations and further research</h4>
+<ul>
+<li>35 countries with no GDP were dropped, so results lean towards larger countries.</li>
+<li>Blank coal, gas and cement values were imputed with 0. We proved the other fuels add up to total CO2, but this is still an assumption.</li>
+<li>We only compared 2000 and 2022, so an unusual start or end year could affect a country’s result.</li>
+<li>Every country counts equally in (39 of 163), whatever its size.</li>
+<li>Some countries may have cut CO2 because of economic problems or conflict (like Ukraine), not cleaner energy.</li>
+<li>CO2 is counted where goods are made, so countries could cut CO2 by importing goods.</li>
+<li>Results show links, not proof of cause.</li>
+<li>Further research: check consumption-based CO2, find out what replaced coal, and follow yearly trends instead of only 2000 vs 2022.</li>
+</ul>
+<h4>Sources</h4>
+<ul>
+<li>Dataset provided by the DSB4 bootcamp, General Assembly Bahrain</li>
+<li>Our World in Data, CO2 and Greenhouse Gas Emissions: <a href="https://github.com/owid/co2-data">https://github.com/owid/co2-data</a></li>
+</ul>
+<p><strong>Tools:</strong> Python, Matplotlib, Seaborn, missingno, Pandas</p>
+</div>
+</details>
+</div>
+</article>
+
+<article class="project row">
+<h3>Bahrain Rental Price Prediction – Project 3</h3>
+<div>
+<p>My entry in the Kaggle competition Bahrain Real Estate Rental Price Prediction Challenge.</p>
+<ul class="links"><li><a href="https://github.com/AlyaAwachi/Project.-3.git">Code on GitHub</a></li></ul>
+<details>
+<summary>Read more about Bahrain Rental Price Prediction</summary>
+<div>
+<h4>Project overview</h4>
+<p>This project is my entry in the Kaggle competition Bahrain Real Estate Rental Price Prediction Challenge.</p>
+<p><strong>Goal:</strong> predict the monthly rent (in BHD) of residential properties in Bahrain from listing data such as location, size, number of rooms and amenities.</p>
+<p><strong>Evaluation metric:</strong> Mean Absolute Error (MAE), the average number of BHD the prediction is off by. Lower is better.</p>
+<p><strong>First baseline Kaggle score:</strong> 142.46</p>
+</div>
+</details>
+</div>
+</article>
+</section>
+</main>
+<footer><div class="wrap">Alya Zuhair Awachi</div></footer>
+<script>
+(function(){
+var c=document.getElementById('records'),x=c.getContext('2d'),dots=[],start,frame;
+var still=matchMedia('(prefers-reduced-motion: reduce)');
+for(var i=0;i<96;i++){var g=i%4,n=Math.floor(i/4);dots.push({g:g,tx:70+g*140+(n%4)*24,ty:390-Math.floor(n/4)*34});}
+function scatter(){dots.forEach(function(d){d.sx=30+Math.random()*570;d.sy=30+Math.random()*410;});}
+function draw(p){
+var s=getComputedStyle(document.documentElement);
+x.clearRect(0,0,640,480);
+dots.forEach(function(d){
+x.fillStyle=s.getPropertyValue(d.g===2?'--flag':(d.g%2?'--teal':'--ink'));
+x.fillRect(d.sx+(d.tx-d.sx)*p,d.sy+(d.ty-d.sy)*p,16,16);
+});
+}
+function run(){
+cancelAnimationFrame(frame);scatter();start=null;
+if(still.matches){draw(1);return;}
+function step(t){
+if(!start)start=t;
+var p=Math.max(0,Math.min(1,(t-start-600)/1600));
+draw(1-Math.pow(1-p,3));
+if(p<1)frame=requestAnimationFrame(step);
+}
+frame=requestAnimationFrame(step);
+}
+document.getElementById('replay').addEventListener('click',run);
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',function(){draw(1);});
+if(still.matches)document.getElementById('replay').hidden=true;
+run();
+})();
+</script>
+</body>
+</html>
